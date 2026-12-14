@@ -1,0 +1,6 @@
+# Build
+banker
+*.o
+
+# Generated output
+result.txt
